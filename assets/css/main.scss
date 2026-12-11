@@ -528,6 +528,7 @@ html[data-theme="dark"] .publication-venue--preprint {
 .service-role-list,
 .service-journal-grid,
 .service-review-recognition,
+.service-conference-organization,
 .service-conference-grid,
 .service-history {
   margin-left: 10.35rem;
@@ -622,6 +623,14 @@ html[data-theme="dark"] .publication-venue--preprint {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 13rem;
   gap: 2.25rem;
+}
+
+.service-conference-organization {
+  margin-bottom: 1.35rem;
+}
+
+.service-conference-organization strong {
+  font-weight: 650;
 }
 
 .service-subheading {
@@ -773,6 +782,7 @@ html[data-theme="dark"] .service-review-recognition {
   .service-role-list,
   .service-journal-grid,
   .service-review-recognition,
+  .service-conference-organization,
   .service-conference-grid,
   .service-history {
     margin-left: 0;

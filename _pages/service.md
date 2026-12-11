@@ -48,6 +48,13 @@ author_profile: true
       <p>NeurIPS 2026 · <strong>Top Reviewer</strong></p>
     </div>
 
+    <div class="service-conference-organization">
+      <h3 class="service-subheading">Conference Organization</h3>
+      <ul class="service-chair-list">
+        <li><span><strong>Publication Chair</strong> · <a href="https://itca2026.iaecst.org/">ITCA 2026</a></span><time datetime="2026">2026</time></li>
+      </ul>
+    </div>
+
     <div class="service-conference-grid">
       <div>
         <h3 class="service-subheading">Program Committee</h3>
