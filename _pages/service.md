@@ -50,29 +50,18 @@ author_profile: true
 
     <div class="service-conference-organization">
       <h3 class="service-subheading">Conference Organization</h3>
-      <ul class="service-chair-list">
-        <li><span><strong>Publication Chair</strong> · <a href="https://itca2026.iaecst.org/">ITCA 2026</a></span><time datetime="2026">2026</time></li>
-      </ul>
+      <div class="service-year-row"><span class="service-year">2026</span><span><a href="https://itca2026.iaecst.org/">ITCA</a> (Publication Chair) · <span class="service-conference-event">KAUST Rising Stars in AI Symposium</span> (Session Chair)</span></div>
+      <div class="service-year-row"><span class="service-year">2025</span><span><span class="service-conference-event">IEEE BigData</span> (Session Chair)</span></div>
+      <div class="service-year-row"><span class="service-year">2020</span><span><span class="service-conference-event">CIKM</span> (Session Chair)</span></div>
     </div>
 
-    <div class="service-conference-grid">
-      <div>
-        <h3 class="service-subheading">Program Committee</h3>
-        <div class="service-year-row"><span class="service-year">2027</span><span>SIGMOD Demo · PVLDB · PVLDB Demo · SIGKDD · ICLR · ICML · AAAI · IJCAI · WWW · WSDM · EDBT · PAKDD · IJCNN</span></div>
-        <div class="service-year-row"><span class="service-year">2026</span><span>SIGMOD Demo · PVLDB Demo · SIGKDD · ICML · AAAI · NeurIPS · PAKDD · BigData · ACML · <a href="https://cnicds.github.io/ICDM2026/">ADSD (ICDM Workshop)</a></span></div>
-        <div class="service-year-row"><span class="service-year">2025</span><span>PVLDB Demo · AAAI · IJCAI · PAKDD · ACML</span></div>
-        <div class="service-year-row"><span class="service-year">2024</span><span>AAAI · IJCAI · PAKDD</span></div>
-        <div class="service-year-row"><span class="service-year">2023</span><span>AAAI · PAKDD</span></div>
-      </div>
-
-      <div>
-        <h3 class="service-subheading">Session Chair</h3>
-        <ul class="service-chair-list">
-          <li><span>KAUST Rising Stars in AI Symposium</span><time>2026</time></li>
-          <li><span>IEEE BigData</span><time>2025</time></li>
-          <li><span>CIKM</span><time>2020</time></li>
-        </ul>
-      </div>
+    <div class="service-program-committee">
+      <h3 class="service-subheading">Program Committee</h3>
+      <div class="service-year-row"><span class="service-year">2027</span><span>SIGMOD Demo · PVLDB · PVLDB Demo · SIGKDD · ICLR · ICML · AAAI · IJCAI · WWW · WSDM · EDBT · PAKDD · IJCNN</span></div>
+      <div class="service-year-row"><span class="service-year">2026</span><span>SIGMOD Demo · PVLDB Demo · SIGKDD · ICML · AAAI · NeurIPS · PAKDD · BigData · ACML · <a href="https://cnicds.github.io/ICDM2026/">ADSD (ICDM Workshop)</a></span></div>
+      <div class="service-year-row"><span class="service-year">2025</span><span>PVLDB Demo · AAAI · IJCAI · PAKDD · ACML</span></div>
+      <div class="service-year-row"><span class="service-year">2024</span><span>AAAI · IJCAI · PAKDD</span></div>
+      <div class="service-year-row"><span class="service-year">2023</span><span>AAAI · PAKDD</span></div>
     </div>
   </section>
 
