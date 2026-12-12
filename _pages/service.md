@@ -50,9 +50,9 @@ author_profile: true
 
     <div class="service-conference-organization">
       <h3 class="service-subheading">Conference Organization</h3>
-      <div class="service-year-row"><span class="service-year">2026</span><span><a href="https://itca2026.iaecst.org/">ITCA</a> (Publication Chair) · <span class="service-conference-event">KAUST Rising Stars in AI Symposium</span> (Session Chair)</span></div>
-      <div class="service-year-row"><span class="service-year">2025</span><span><span class="service-conference-event">IEEE BigData</span> (Session Chair)</span></div>
-      <div class="service-year-row"><span class="service-year">2020</span><span><span class="service-conference-event">CIKM</span> (Session Chair)</span></div>
+      <div class="service-year-row"><span class="service-year">2026</span><span><a href="https://itca2026.iaecst.org/">ITCA</a> (Publication Chair) · <a href="https://www.kaust.edu.sa/events/rsais26/">KAUST Rising Stars in AI Symposium</a> (Session Chair)</span></div>
+      <div class="service-year-row"><span class="service-year">2025</span><span><a href="https://conferences.cis.um.edu.mo/ieeebigdata2025/index.html">IEEE BigData</a> (Session Chair)</span></div>
+      <div class="service-year-row"><span class="service-year">2020</span><span><a href="https://www.sigweb.org/cikm/">CIKM</a> (Session Chair)</span></div>
     </div>
 
     <div class="service-program-committee">
