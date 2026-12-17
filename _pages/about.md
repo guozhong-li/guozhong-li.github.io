@@ -38,6 +38,13 @@ redirect_from:
     </div>
     <div class="homepage-news-list">
       <article class="homepage-news-item">
+        <time datetime="2026-12">2026.12</time>
+        <div class="homepage-news-content">
+          <p class="homepage-news-headline">One paper <a class="news-paper-link" href="https://arxiv.org/abs/2606.00024"><i class="ai ai-arxiv" aria-hidden="true"></i> ART</a> has been accepted by ICLR 2027!</p>
+          <p class="homepage-news-summary">ART monitors attention outputs during decoding and stops redundant KV-cache block accesses to improve LLM generation throughput.</p>
+        </div>
+      </article>
+      <article class="homepage-news-item">
         <time datetime="2026-11">2026.11</time>
         <div class="homepage-news-content">
           <p class="homepage-news-headline">Our preprint <a class="news-paper-link" href="https://arxiv.org/abs/2611.25374"><i class="ai ai-arxiv" aria-hidden="true"></i> ObliSC</a> is now available on arXiv.</p>
@@ -135,7 +142,7 @@ redirect_from:
           <div>
             <h3>Efficient LLM Inference</h3>
             <p class="homepage-direction__summary">Semantic context selection, KV-cache optimization, runtime attention control, and coordinated multi-model reasoning.</p>
-            <span class="pub-links"><span class="pub-links__label">Selected work:</span><a href="https://arxiv.org/abs/2602.20732"><i class="ai ai-arxiv" aria-hidden="true"></i> CHESS: arXiv,</a><a href="https://arxiv.org/abs/2606.00024"><i class="ai ai-arxiv" aria-hidden="true"></i> ART: arXiv,</a><a href="https://arxiv.org/abs/2608.09412"><i class="ai ai-arxiv" aria-hidden="true"></i> KVDiagnosis: arXiv,</a><a href="https://arxiv.org/abs/2608.20927"><i class="ai ai-arxiv" aria-hidden="true"></i> MentorPulse: arXiv</a></span>
+            <span class="pub-links"><span class="pub-links__label">Selected work:</span><a href="https://arxiv.org/abs/2602.20732"><i class="ai ai-arxiv" aria-hidden="true"></i> CHESS: arXiv,</a><a href="https://arxiv.org/abs/2606.00024"><i class="ai ai-arxiv" aria-hidden="true"></i> ART: ICLR'27,</a><a href="https://arxiv.org/abs/2608.09412"><i class="ai ai-arxiv" aria-hidden="true"></i> KVDiagnosis: arXiv,</a><a href="https://arxiv.org/abs/2608.20927"><i class="ai ai-arxiv" aria-hidden="true"></i> MentorPulse: arXiv</a></span>
             <span class="research-ongoing"><strong>Ongoing:</strong> KV-cache orchestration and adaptive multi-model coordination.</span>
           </div>
         </article>
