@@ -40,7 +40,7 @@ redirect_from:
       <article class="homepage-news-item">
         <time datetime="2026-12">2026.12</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://arxiv.org/abs/2606.00024"><i class="ai ai-arxiv" aria-hidden="true"></i> ART</a> has been accepted by ICLR 2027!</p>
+          <p class="homepage-news-headline">🎉 Our paper <a class="news-paper-link" href="https://arxiv.org/abs/2606.00024"><i class="ai ai-arxiv" aria-hidden="true"></i> ART</a> has been accepted by ICLR 2027!</p>
           <p class="homepage-news-summary">ART monitors attention outputs during decoding and stops redundant KV-cache block accesses to improve LLM generation throughput.</p>
         </div>
       </article>
