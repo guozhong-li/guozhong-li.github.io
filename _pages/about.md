@@ -40,7 +40,7 @@ redirect_from:
       <article class="homepage-news-item">
         <time datetime="2026-12">2026.12</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">One paper <a class="news-paper-link" href="https://arxiv.org/abs/2606.00024"><i class="ai ai-arxiv" aria-hidden="true"></i> ART</a> has been accepted by ICLR 2027!</p>
+          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://arxiv.org/abs/2606.00024"><i class="ai ai-arxiv" aria-hidden="true"></i> ART</a> has been accepted by ICLR 2027!</p>
           <p class="homepage-news-summary">ART monitors attention outputs during decoding and stops redundant KV-cache block accesses to improve LLM generation throughput.</p>
         </div>
       </article>
@@ -60,7 +60,7 @@ redirect_from:
       <article class="homepage-news-item">
         <time datetime="2026-09">2026.09</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">One paper <a class="news-paper-link" href="https://github.com/rdzuo/tsketch"><i class="fab fa-github" aria-hidden="true"></i> TSTUDIO</a> has been accepted by ICDE 2027!</p>
+          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://github.com/rdzuo/tsketch"><i class="fab fa-github" aria-hidden="true"></i> TSTUDIO</a> has been accepted by ICDE 2027!</p>
           <p class="homepage-news-summary">Discovers semantic TSketch tokens that shorten long time-series inputs, accelerating Transformer training by 2–120× while maintaining or improving classification accuracy.</p>
         </div>
       </article>
@@ -88,14 +88,14 @@ redirect_from:
       <article class="homepage-news-item">
         <time datetime="2026-05">2026.05</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">One paper <a class="news-paper-link" href="https://dl.acm.org/doi/10.1145/3770855.3817713"><i class="ai ai-acmdl" aria-hidden="true"></i> HTSA</a> has been accepted by KDD 2026!</p>
+          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://dl.acm.org/doi/10.1145/3770855.3817713"><i class="ai ai-acmdl" aria-hidden="true"></i> HTSA</a> has been accepted by KDD 2026!</p>
           <p class="homepage-news-summary">Selects representative subgraphs to summarize hierarchical time series while preserving structural and temporal patterns.</p>
         </div>
       </article>
       <article class="homepage-news-item">
         <time datetime="2026-04">2026.04</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">One paper <a class="news-paper-link" href="https://ieeexplore.ieee.org/document/11475773/"><i class="ai ai-ieee" aria-hidden="true"></i> GraphComp</a> has been accepted by TKDE!</p>
+          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://ieeexplore.ieee.org/document/11475773/"><i class="ai ai-ieee" aria-hidden="true"></i> GraphComp</a> has been accepted by TKDE!</p>
           <p class="homepage-news-summary">Uses temporal graph autoencoders to compress scientific data under user-defined point-wise error bounds.</p>
         </div>
       </article>
