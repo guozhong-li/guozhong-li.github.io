@@ -88,15 +88,6 @@ author_profile: true
       <article class="publication-entry">
         <div class="publication-year">2026</div>
         <div class="publication-entry__body">
-          <h3 class="publication-title">ART: Attention Run-time Termination for Efficient Large Language Model Decoding</h3>
-          <p class="publication-authors">Chen Qiu, <strong>Guozhong Li</strong>, Cristian McGee, Aritra Dutta, Panos Kalnis</p>
-          <p class="publication-meta"><span class="publication-venue publication-venue--preprint">arXiv</span> arXiv:2606.00024</p>
-          <p class="publication-actions"><a class="paper-source" href="https://arxiv.org/abs/2606.00024"><span class="ai ai-arxiv" aria-hidden="true"></span> Paper</a></p>
-        </div>
-      </article>
-      <article class="publication-entry">
-        <div class="publication-year">2026</div>
-        <div class="publication-entry__body">
           <h3 class="publication-title">CHESS: Context-aware Hierarchical Efficient Semantic Selection for Long-Context LLM Inference</h3>
           <p class="publication-authors">Chao Fei, <strong>Guozhong Li</strong>, Chenxi Liu, Panos Kalnis</p>
           <p class="publication-meta"><span class="publication-venue publication-venue--preprint">arXiv</span> arXiv:2602.20732</p>
