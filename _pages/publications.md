@@ -113,7 +113,7 @@ author_profile: true
         <div class="publication-year">2027</div>
         <div class="publication-entry__body">
           <h3 class="publication-title">ART: Attention Run-time Termination for Efficient Large Language Model Decoding</h3>
-          <p class="publication-authors">Chen Qiu, <strong>Guozhong Li</strong>, Cristian McGee, Aritra Dutta, Panos Kalnis</p>
+          <p class="publication-authors">Chen Qiu, <strong>Guozhong Li<sup title="Corresponding author">✉︎</sup></strong>, Cristian McGee, Aritra Dutta, Panos Kalnis</p>
           <p class="publication-meta"><span class="publication-venue">ICLR</span> International Conference on Learning Representations, accepted, 2027</p>
           <p class="publication-actions"><a class="paper-source" href="https://arxiv.org/abs/2606.00024"><span class="ai ai-arxiv" aria-hidden="true"></span> Paper</a></p>
         </div>
