@@ -88,21 +88,21 @@ redirect_from:
       <article class="homepage-news-item">
         <time datetime="2026-05">2026.05</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://dl.acm.org/doi/10.1145/3770855.3817713"><i class="ai ai-acmdl" aria-hidden="true"></i> HTSA</a> has been accepted by KDD 2026!</p>
+          <p class="homepage-news-headline">🎉 Our paper <a class="news-paper-link" href="https://dl.acm.org/doi/10.1145/3770855.3817713"><i class="ai ai-acmdl" aria-hidden="true"></i> HTSA</a> has been accepted by KDD 2026!</p>
           <p class="homepage-news-summary">Selects representative subgraphs to summarize hierarchical time series while preserving structural and temporal patterns.</p>
         </div>
       </article>
       <article class="homepage-news-item">
         <time datetime="2026-04">2026.04</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://ieeexplore.ieee.org/document/11475773/"><i class="ai ai-ieee" aria-hidden="true"></i> GraphComp</a> has been accepted by TKDE!</p>
+          <p class="homepage-news-headline">🎉 Our paper <a class="news-paper-link" href="https://ieeexplore.ieee.org/document/11475773/"><i class="ai ai-ieee" aria-hidden="true"></i> GraphComp</a> has been accepted by TKDE!</p>
           <p class="homepage-news-summary">Uses temporal graph autoencoders to compress scientific data under user-defined point-wise error bounds.</p>
         </div>
       </article>
       <article class="homepage-news-item">
         <time datetime="2025-12">2025.12</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://ieeexplore.ieee.org/document/11401426/"><i class="ai ai-ieee" aria-hidden="true"></i> LLMComp</a> was published at IEEE BigData 2025.</p>
+          <p class="homepage-news-headline">🎉 Our paper <a class="news-paper-link" href="https://ieeexplore.ieee.org/document/11401426/"><i class="ai ai-ieee" aria-hidden="true"></i> LLMComp</a> was published at IEEE BigData 2025.</p>
           <p class="homepage-news-summary">Recasts scientific data compression as LLM-based top-k prediction while preserving strict error bounds.</p>
         </div>
       </article>
