@@ -60,7 +60,7 @@ redirect_from:
       <article class="homepage-news-item">
         <time datetime="2026-09">2026.09</time>
         <div class="homepage-news-content">
-          <p class="homepage-news-headline">Our paper <a class="news-paper-link" href="https://github.com/rdzuo/tsketch"><i class="fab fa-github" aria-hidden="true"></i> TSTUDIO</a> has been accepted by ICDE 2027!</p>
+          <p class="homepage-news-headline">🎉 Our paper <a class="news-paper-link" href="https://github.com/rdzuo/tsketch"><i class="fab fa-github" aria-hidden="true"></i> TSTUDIO</a> has been accepted by ICDE 2027!</p>
           <p class="homepage-news-summary">Discovers semantic TSketch tokens that shorten long time-series inputs, accelerating Transformer training by 2–120× while maintaining or improving classification accuracy.</p>
         </div>
       </article>
